@@ -19988,7 +19988,7 @@
     "id": "mindmap-ai",
     "name": "Mindmap AI",
     "author": "prashantyella",
-    "description": "Desktop-first plugin that orchestrates the Mindmap Python engine. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Summarize notes, suggest tags and links, and research Apple Books highlights with a local, private AI workflow. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "prashantyella/mindmap-obsidian"
   },
   {
